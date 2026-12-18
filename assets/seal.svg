@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="#503e2b">
+ <title>Shumock Masonry, established 1981</title>
+ <defs>
+  <path id="upper" d="M19 90a71 71 0 1 1 142 0"/>
+  <path id="lower" d="M10 90a80 80 0 1 0 160 0"/>
+  <pattern id="cut" width="2.2" height="2.2" patternUnits="userSpaceOnUse"><path d="M0 0l3 3" stroke="#503e2b" stroke-width=".65"/></pattern>
+ </defs>
+ <g fill="none" stroke="#70583e">
+  <circle cx="90" cy="90" r="88"/><circle cx="90" cy="90" r="85" stroke-width=".6"/>
+  <circle cx="90" cy="90" r="65" stroke-width=".65"/><circle cx="90" cy="90" r="62" stroke-dasharray="1 2.2"/>
+ </g>
+ <g font-family="Georgia,serif" font-size="12.7" text-anchor="middle" letter-spacing="2">
+  <text><textPath href="#upper" startOffset="50%">SHUMOCK MASONRY</textPath></text>
+  <text><textPath href="#lower" startOffset="50%">BUCKS COUNTY, PA</textPath></text>
+  <text x="90" y="129" font-size="11.5" letter-spacing="1.6">EST. 1981</text>
+ </g>
+ <path d="M15 86l3 5-3 5-3-5zm150 0 3 5-3 5-3-5z"/>
+ <g stroke="#503e2b" stroke-width="1.7" stroke-linejoin="round" fill="none">
+  <g transform="rotate(43 90 80)">
+   <path d="M87 46h6l1 65q0 6-8 3z" fill="url(#cut)"/>
+   <path d="M63 39h26l23 4 5 4-27-1-27 3z" fill="url(#cut)"/>
+   <path d="M63 39h6v10h-6zM86 39h8v9h-8z"/>
+  </g>
+  <g transform="rotate(-43 90 80)" fill="#eadeca">
+   <path d="M89 43q1-5 2 0l14 36q1 5-4 5H79q-5 0-4-5Z"/>
+   <path d="M90 46v35H78z" fill="url(#cut)" stroke="none"/>
+   <path d="M88 95V78l4-4v21M86 94h8l1 20q-5 7-10 0Z"/>
+   <path d="M86 99h8m-6 1v14"/>
+  </g>
+ </g>
+</svg>

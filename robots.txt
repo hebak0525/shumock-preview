@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shumockmasonry.com/sitemap.xml

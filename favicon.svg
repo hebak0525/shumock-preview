@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 67">
+  <rect width="84" height="67" rx="8" fill="#24251d"/><title>Shumock Masonry arch</title>
+  <defs>
+    <g id="pier" fill="#ecd1a0">
+      <path d="M2 41.5A40 40 0 0 1 4 30l14.6 5.4A24 24 0 0 0 17.5 41.5z"/>
+      <path d="M4.8 27.9A40 40 0 0 1 11.6 17l11.7 10.1a24 24 0 0 0-3.9 6.3z"/>
+      <path d="M13 15.4a40 40 0 0 1 10.3-7.6l7.3 13.8a24 24 0 0 0-5.9 4z"/>
+      <path d="M25.3 6.8a40 40 0 0 1 9.9-3L38 19a24 24 0 0 0-5.7 1.6z"/>
+      <path d="M0 44h20v5H0zM2.5 51h15v6h-15zM2.5 59h15v7h-15z"/>
+    </g>
+  </defs>
+  <g transform="translate(8 7) scale(.8)"><use href="#pier"/><use href="#pier" transform="translate(84) scale(-1 1)"/>
+  <path fill="#ecd1a0" d="M36.8 0h10.4L44 22h-4z"/>
+</g></svg>
